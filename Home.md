@@ -2,11 +2,11 @@ Welcome to the system-votation-api wiki!
 
 ## Desenvolvedores do projeto
 
-- Bianca Neves da Silva 
-- Priscila Angel Rodrigues Silva 
 - Alan Henrique Rangel Ferreira 
 - Alexandre Freitas Souza 
+- Bianca Neves da Silva 
 - Guilherme Ribeiro de Macedo
+- Priscila Angel Rodrigues Silva 
 
 ## Slides
 
