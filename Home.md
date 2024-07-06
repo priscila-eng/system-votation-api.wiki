@@ -7,3 +7,11 @@ Welcome to the system-votation-api wiki!
 - Alan Henrique Rangel Ferreira 
 - Alexandre Freitas Souza 
 - Guilherme Ribeiro de Macedo
+
+## Slides
+
+## Projeto
+
+## Paradigmas da linguagem
+
+## Referências
