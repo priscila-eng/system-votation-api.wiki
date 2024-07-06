@@ -1,6 +1,6 @@
 Welcome to the system-votation-api wiki!
 
-## Desenvolvedores do projeto
+# Desenvolvedores do projeto
 
 - Alan Henrique Rangel Ferreira 
 - Alexandre Freitas Souza 
@@ -8,10 +8,13 @@ Welcome to the system-votation-api wiki!
 - Guilherme Ribeiro de Macedo
 - Priscila Angel Rodrigues Silva 
 
-## Slides
+# Slides
 
-## Projeto
+# Projeto
+## Objetivo do Projeto
+# Paradigmas da linguagem
 
-## Paradigmas da linguagem
+# Referências
 
-## Referências
+[1]: https://blog.logrocket.com/how-to-build-a-blockchain-in-rust/ 
+[2]: https://pt.w3d.community/jhonattanfarias/como-construir-uma-blockchain-do-zero-em-rust-50ld 
