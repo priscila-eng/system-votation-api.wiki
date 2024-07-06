@@ -10,6 +10,8 @@ Welcome to the system-votation-api wiki!
 
 ## Slides
 
+## Histórico e Versões da linguagem
+
 ## Projeto
 O **System Votation** é um sistema de votação segura desenvolvido em Rust e utilizando tecnologia de blockchain. O objetivo deste projeto é garantir que cada voto seja único, seguro e registrado de forma imutável, permitindo um processo seguro de votação.
 ### Premissas
