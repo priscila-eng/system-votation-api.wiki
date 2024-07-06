@@ -25,7 +25,14 @@ O **Sistema de Votação** é destinado a:
 ### Domínio
 O sistema atende a instituições e grupo de pessoas que necessitam realizar eleições seguras e confiáveis, com integridade e transparência no processo de votação.
 
-# Paradigmas da linguagem
+## Construtores
+
+## Paradigmas da linguagem
+
+## Avaliação da linguagem
+
+## Custo e outros
+
 
 ## Referências
 
