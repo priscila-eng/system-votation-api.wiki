@@ -23,7 +23,7 @@ O **Sistema de Votação** é destinado a:
 - **Eleitores:** Indivíduos que participam das eleições.
 
 ### Domínio
-O sistema atende a organizações e instituições que necessitam realizar eleições seguras e confiáveis, onde a transparência e a integridade dos votos são essenciais.
+O sistema atende a instituições e grupo de pessoas que necessitam realizar eleições seguras e confiáveis, com integridade e transparência no processo de votação.
 
 # Paradigmas da linguagem
 
