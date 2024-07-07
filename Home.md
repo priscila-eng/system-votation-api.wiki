@@ -19,9 +19,20 @@ Rust é uma linguagem de programação multiparadigma compilada desenvolvida pel
 ### Compilador
 - Nos primeiros anos de desenvolvimento, Rust usava um compilador original escrito em **OCaml**. Este compilador serviu como uma ferramenta de prototipagem rápida.
 - Em 2011, a equipe decidiu reescrever o compilador em Rust. Este novo compilador, chamado **rustc**, substituiu a versão em OCaml. Ele conseguiu compilar-se pela primeira vez em 2011 e utiliza o **LLVM** como back-end. Foi lançada pela primeira vez uma versão numerada pré-alfa em 2012. Rust 1.0, a primeira versão estável, foi lançada em 15 de maio de 2015.
+### Versões da linguagem
+- Rust 1.0 (Maio de 2015): Esta versão marcou o lançamento da primeira versão estável de Rust. Com o lançamento do Rust 1.0 e do Rust 2015, a equipe se comprometeu com a compatibilidade com versões anteriores, garantindo uma base sólida para as pessoas construírem projetos em cima. Como é a edição padrão, não há como portar seu código para o Rust 2015; ele simplesmente é .
 
+- Rust 1.15 (Fevereiro de 2017): Introduziu melhorias significativas no compilador, tornando-o mais rápido e eficiente. Esta versão também introduziu o suporte para compilação incremental, que permite compilar código de maneira mais rápida e eficiente.
 
+- Rust 1.26 (Maio de 2018): Adicionou suporte para o uso de impl Trait, tornando a escrita de código genérico mais fácil e flexível.
 
+- Rust 1.31 (Dezembro de 2018): Lançamento da edição 2018, introduziu mudanças no sistema de caminho e módulo, para simplificar o sistema de módulos e deixar mais claro o que está acontecendo.
+
+- Rust 1.39 (Novembro de 2019): Introduziu as palavras-chaves async/await, facilitando a escrita de código assíncrono.
+
+- Rust 1.45 (Julho de 2020): Melhorou a integração com o sistema de tipos e introduziu novas funcionalidades de ergonomia, facilitando ainda mais o desenvolvimento em Rust.
+- Rust 1.56 (Outubro de 2021): A Rust 2021 Edition contém várias mudanças que trazem novos recursos e mais consistência à linguagem. Adições ao prelude (TryInto, TryFrom e FromIterator), array.into_iter() muda o significado de ser a chamada para IntoIterator::into_iter, entre outros aprimoramentos no compilador e na linguagem, e novos recursos para facilitar a manutenção de código de grandes projetos.
+- Rust 1.82 (programada para ser lançada em outubro de 2024): Adições ao prelude (future, IntoFuture). O static_mut_refslint será um erro grave que não poderá ser desabilitado, isto impedirá que uma referência compartilhada ou mutável seja tomada para um static mut, entre outras mudanças que ainda estão em processo de desenvolvimento. 
 ## Projeto
 O **System Votation** é um sistema de votação segura desenvolvido em Rust e utilizando tecnologia de blockchain. O objetivo deste projeto é garantir que cada voto seja único, seguro e registrado de forma imutável, permitindo um processo seguro de votação.
 ### Premissas
