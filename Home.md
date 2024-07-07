@@ -12,6 +12,7 @@ Welcome to the system-votation-api wiki!
 
 ## Histórico e Versões da linguagem
 
+
 ## Projeto
 O **System Votation** é um sistema de votação segura desenvolvido em Rust e utilizando tecnologia de blockchain. O objetivo deste projeto é garantir que cada voto seja único, seguro e registrado de forma imutável, permitindo um processo seguro de votação.
 ### Premissas
@@ -40,3 +41,4 @@ O sistema atende a instituições e grupo de pessoas que necessitam realizar ele
 
 - [How to build a blockchain in rust](https://blog.logrocket.com/how-to-build-a-blockchain-in-rust/)
 - [Como construir uma blockchain do zero em Rust](https://pt.w3d.community/jhonattanfarias/como-construir-uma-blockchain-do-zero-em-rust-50ld)
+- [The Rust Edition Guide](https://doc.rust-lang.org/edition-guide/introduction.html)
