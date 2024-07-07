@@ -11,6 +11,15 @@ Welcome to the system-votation-api wiki!
 ## Slides
 
 ## Histórico e Versões da linguagem
+Rust é uma linguagem de programação multiparadigma compilada desenvolvida pela Mozilla. A linguagem surgiu como um projeto pessoal de Graydon Hoare, que conseguiu apoio da organização em 2009 e o anunciou em 2010. Ela foi projetada para ser “segura, concorrente e prática”, mas, ao contrário de outras linguagens seguras, Rust não utiliza um coletor de lixo. Além disso, Rust possui suporte nativo ao WebAssembly, o que a torna uma escolha popular para o desenvolvimento de aplicações web de alto desempenho.
+
+### Histórico
+- O desenvolvimento de Rust começou em 2006, como um projeto pessoal de Graydon Hoare. Em 2009, a Mozilla reconheceu o projeto da linguagem e começou a patrocinar seu desenvolvimento. Em 2010, o projeto foi anunciado publicamente e o primeiro commit no repositório oficial foi feito.
+- Em 2012, foi lançada a primeira versão pública de Rust, a versão 0.1, que começou a atrair a atenção da comunidade de desenvolvedores devido às suas características de segurança e performance.
+### Compilador
+- Nos primeiros anos de desenvolvimento, Rust usava um compilador original escrito em **OCaml**. Este compilador serviu como uma ferramenta de prototipagem rápida.
+- Em 2011, a equipe decidiu reescrever o compilador em Rust. Este novo compilador, chamado **rustc**, substituiu a versão em OCaml. Ele conseguiu compilar-se pela primeira vez em 2011 e utiliza o **LLVM** como back-end. Foi lançada pela primeira vez uma versão numerada pré-alfa em 2012. Rust 1.0, a primeira versão estável, foi lançada em 15 de maio de 2015.
+
 
 
 ## Projeto
