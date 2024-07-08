@@ -51,6 +51,10 @@ O sistema atende a instituições e grupo de pessoas que necessitam realizar ele
 ## Construtores
 
 ## Paradigmas da linguagem
+Rust é uma linguagem de programação que combina paradigmas de programação imperativa, funcional e orientada a objetos, foi projetado para superar algumas das limitações e problemas comumente encontrados em C, especialmente no que diz respeito à segurança da memória e ao gerenciamento de recursos.
+### Rust x C
+- Rust tem um sistema de tipos robusto, garante a segurança da memória em tempo de compilação. Isso significa que muitas classes de erros comuns em C, como vazamentos de memória e ponteiros nulos, são prevenidos antes mesmo de o programa ser executado.
+- Em C, o gerenciamento de memória é manual. O programador é responsável por alocar e desalocar memória usando funções como **malloc** e **free**. Isso pode levar a erros de uso após liberação (use-after-free), e vazamentos de memória.
 
 ## Avaliação da linguagem
 ### Vantagens do Rust
