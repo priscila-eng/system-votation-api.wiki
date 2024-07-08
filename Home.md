@@ -53,7 +53,25 @@ O sistema atende a instituições e grupo de pessoas que necessitam realizar ele
 ## Paradigmas da linguagem
 
 ## Avaliação da linguagem
-
+### Vantagens do Rust
+#### Segurança de memória
+- Rust oferece segurança de memória em tempo de compilação, evitando erros comuns em C, como ponteiros nulos, uso após liberação e vazamentos de memória.
+- No sistema de votação, a segurança de memória garante que as informações de votação e eleições sejam gerenciadas de forma segura sem riscos de corrupção de dados.
+#### Concorrência 
+- O modelo de concorrência de Rust, combinado com o sistema de tipos, previne condições de corrida e outros problemas relacionados à concorrência.
+- A verificação de empréstimo (borrow checker) de Rust assegura que múltiplos threads possam operar simultaneamente no sistema de votação sem causar inconsistências nos dados.
+#### Desempenho
+- Rust oferece desempenho comparável ao C, sendo adequado para sistemas de alto desempenho e com recursos limitados.
+- Essa vantagem na linguagem permitiria que o sistema de votação processasse rapidamente grandes volumes de dados de eleições e votos. 
+#### Abstrações e expressividade
+- Rust proporciona abstrações de alto nível, como enums e traits, facilitando a escrita de código.
+- O uso de enums simplificou a lógica de processamento de votos, tornando o código mais legível.
+### Desvantagens do Rust
+- Rust tende a ter tempos de compilação mais longos em comparação com outras linguagens. A compilação do sistema de votação não ficou tão rápido, para levantar toda a estrutura e compilar todos os módulos, leva algum tempo.
+### Avaliação no contexto do projeto
+- A segurança de memória e a concorrência segura foram cruciais para garantir a integridade e confiabilidade do sistema de votação. 
+- O desempenho eficiente de Rust é um benefício, permitindo processar rapidamente dados de eleições e votos.
+- A curva de aprendizado e os tempos de compilação mais longos foram os principais desafios encontrados.
 ## Custo e outros
 
 
