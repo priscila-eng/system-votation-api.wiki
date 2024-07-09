@@ -1,4 +1,4 @@
-Welcome to the system-votation-api wiki!
+Welcome to the LadeiraVote wiki!
 
 ## Desenvolvedores do projeto
 
