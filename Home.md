@@ -170,56 +170,26 @@ Em Rust, o sistema de tipos e o borrow checker ajudam a garantir que cada eleito
 - A segurança de memória e a concorrência segura foram cruciais para garantir a integridade e confiabilidade do sistema de votação. 
 - O desempenho eficiente de Rust é um benefício, permitindo processar rapidamente dados de eleições e votos.
 - A curva de aprendizado e os tempos de compilação mais longos foram os principais desafios encontrados.
+
 ## Custo e outros
 Custos de Projetos com Rust e Blockchain
 Os projetos desenvolvidos com Rust e tecnologias de blockchain podem incorrer em diversos tipos de custos, que podem variar dependendo da complexidade e dos requisitos específicos do projeto.
+1. Custo de Aprendizado: Alto
 
-1. Custos de Desenvolvimento:
+Rust  requer familiaridade com conceitos avançados de segurança de memória e propriedade. Programadores com experiência em C/C++ podem encontrar a transição mais suave, mas iniciantes podem enfrentar um desafio maior devido à rigidez do sistema de tipos e à abordagem única de gerenciamento de memória.
 
-- Treinamento e Curva de Aprendizado: Embora Rust seja altamente eficiente e seguro, a curva de aprendizado pode ser íngreme para desenvolvedores acostumados com outras linguagens. Isso pode resultar em custos adicionais para treinamento e tempo de adaptação.
-- Tempo de Desenvolvimento: Rust oferece segurança e desempenho elevados, mas isso pode vir com o custo de tempos de desenvolvimento mais longos, especialmente durante a fase inicial de adaptação à linguagem.
+2. Custo de Compilação: Moderado
 
-2. Custos de Infraestrutura:
+O compilador de Rust realiza análises estáticas detalhadas, o que pode resultar em tempos de compilação mais longos em comparação com linguagens de tipagem dinâmica.
 
-- Hardware e Servidores: A execução de nós de blockchain requer infraestrutura robusta para garantir a segurança e a disponibilidade. Dependendo da escala do projeto, os custos com hardware e servidores podem ser significativos.
-- Armazenamento de Dados: Blockchain, por natureza, requer armazenamento de grandes volumes de dados de forma distribuída e imutável. Custos com armazenamento podem aumentar consideravelmente com o crescimento da rede.
+3. Custo de Execução: Baixo
 
-3. Custos de Manutenção:
+Uma vez compilado, o código Rust é altamente eficiente e pode ser executado em diferentes plataformas sem a necessidade de uma máquina virtual específica.
 
-- Atualizações e Manutenção: Projetos de blockchain requerem manutenção contínua para assegurar segurança e eficiência. Isso inclui aplicar atualizações, monitorar a rede e responder a incidentes de segurança.
-- Escalabilidade: A escalabilidade de uma solução blockchain pode exigir ajustes contínuos e melhorias na infraestrutura, o que pode resultar em custos adicionais.
+4. Custo de Manutenção: Baixo
 
-4. Custos de Conformidade Legal:
+Com foco em segurança, Rust facilita a manutenção do código ao longo do tempo. Recursos como gerenciamento de dependências através do Cargo e garantias de segurança durante a compilação ajudam a minimizar problemas comuns de manutenção.
 
-- Regulamentação: Dependendo da jurisdição e do tipo de dados tratados, pode haver custos associados à conformidade com regulamentações de proteção de dados e privacidade, como o GDPR na União Europeia.
-
-## Custos Específicos do Projeto "System Votation"
-O projeto "System Votation" é um sistema de votação segura desenvolvido em Rust e utilizando tecnologia de blockchain. A seguir estão os principais custos associados a este projeto específico:
-
-1. Desenvolvimento:
-
-- Equipe de Desenvolvimento: Custos com salários de desenvolvedores especializados em Rust e blockchain. O projeto conta com uma equipe composta por Alan Henrique Rangel Ferreira, Alexandre Freitas Souza, Bianca Neves da Silva, Guilherme Ribeiro de Macedo e Priscila Angel Rodrigues Silva.
-- Ferramentas de Desenvolvimento: Licenças de software, ferramentas de desenvolvimento e ambientes de teste necessários para a criação e manutenção do sistema.
-
-2. Infraestrutura:
-
-- Servidores: Custos associados à hospedagem e execução dos nós de blockchain, garantindo alta disponibilidade e segurança do sistema de votação.
-- Armazenamento: Custos de armazenamento dos dados de votação e blockchain, assegurando integridade e imutabilidade das informações.
-
-3. Manutenção:
-
-- Suporte Técnico: Custos contínuos com suporte técnico para manutenção do sistema, incluindo a correção de bugs, implementação de melhorias e monitoramento da rede.
-- Atualizações de Segurança: Custos associados a manter o sistema atualizado contra vulnerabilidades de segurança emergentes.
-
-4. Escalabilidade:
-
-- Capacidade de Processamento: Investimentos necessários para escalar a capacidade de processamento do sistema, permitindo que ele lide eficientemente com um número crescente de eleitores e eleições.
-
-5. Conformidade:
-
-- Auditorias e Certificações: Custos com auditorias de segurança e conformidade para assegurar que o sistema atenda a todas as regulamentações aplicáveis e seja confiável para uso em eleições formais.
-
-Em resumo, enquanto o desenvolvimento com Rust e blockchain traz muitos benefícios em termos de segurança e desempenho, ele também acarreta custos significativos que devem ser considerados e planejados adequadamente para assegurar o sucesso do projeto "System Votation".
 
 ## Referências
 
