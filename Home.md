@@ -99,7 +99,45 @@ void process_vote(enum VoteOption option) {
     }
 }
 ```
+No projeto, foi utilizado estruturas de dados como Election e Vote, que beneficiam das abstrações de alto nível de Rust. Exemplo da estrutura:
+```Rust
+use std::collections::HashSet;
 
+pub struct Election {
+    pub election_id: String,
+    pub vote_options: HashSet<String>,
+}
+
+impl Election {
+    pub fn new(election_id: String, vote_options: HashSet<String>) -> Self {
+        Self {
+            election_id,
+            vote_options,
+        }
+    }
+}
+```
+Em C, a mesma estrutura seria mais verbosa e menos segura.
+```C
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+typedef struct {
+    char* election_id;
+    char** vote_options;
+    int num_options;
+} Election;
+
+Election* create_election(char* election_id, char** vote_options, int num_options) {
+    Election* election = (Election*)malloc(sizeof(Election));
+    election->election_id = strdup(election_id);
+    election->vote_options = vote_options;
+    election->num_options = num_options;
+    return election;
+}
+```
+Em Rust, o sistema de tipos e o borrow checker ajudam a garantir que cada eleitor possa votar apenas uma vez e que todos os votos sejam válidos. Este tipo de verificação é muito mais difícil de implementar de forma segura em C, onde o programador deve confiar apenas na lógica e testes rigorosos.
 ## Avaliação da linguagem
 ### Vantagens do Rust
 #### Segurança de memória
