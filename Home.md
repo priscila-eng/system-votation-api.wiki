@@ -55,6 +55,12 @@ Rust é uma linguagem de programação que combina paradigmas de programação i
 ### Rust x C
 - Rust tem um sistema de tipos robusto, garante a segurança da memória em tempo de compilação. Isso significa que muitas classes de erros comuns em C, como vazamentos de memória e ponteiros nulos, são prevenidos antes mesmo de o programa ser executado.
 - Em C, o gerenciamento de memória é manual. O programador é responsável por alocar e desalocar memória usando funções como **malloc** e **free**. Isso pode levar a erros de uso após liberação (use-after-free), e vazamentos de memória.
+```Rust
+fn main() {
+    let x = vec![1, 2, 3];
+}
+```
+
 
 ## Avaliação da linguagem
 ### Vantagens do Rust
