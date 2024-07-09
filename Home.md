@@ -49,6 +49,18 @@ O **Sistema de Votação** é destinado a:
 O sistema atende a instituições e grupo de pessoas que necessitam realizar eleições seguras e confiáveis, com integridade e transparência no processo de votação.
 
 ## Construtores
+Em Rust, a linguagem não possui um conceito de construtores como encontrado em outras linguagens orientadas a objetos, como C++ ou Java. Em vez disso, a prática comum é utilizar uma função associada chamada new para criar novas instâncias de estruturas. Essa função new é definida dentro da implementação (impl) da estrutura e retorna uma nova instância dela. A função new não necessita de um parâmetro self, pois ela é chamada no contexto do tipo e não de uma instância específica.
+
+Construtores Padrão
+Rust oferece suporte a construtores padrão através do uso do trait Default. Quando um tipo implementa o trait Default, ele pode ser instanciado com valores padrão predefinidos. A implementação de Default envolve a definição de uma função default que retorna uma nova instância da estrutura com valores padrão.
+
+Além disso, se todos os campos de uma estrutura implementarem Default, a própria estrutura pode derivar automaticamente o trait Default, o que simplifica a criação de instâncias com valores padrão.
+
+Convenção new e Default
+É uma prática recomendada em Rust que os tipos implementem tanto a função new quanto o trait Default, se for possível. A função new é uma convenção amplamente adotada e esperada pelos desenvolvedores Rust, e sua presença facilita a criação de novas instâncias de tipos. Quando o construtor básico não precisa de argumentos, ele deve ser implementado, mesmo que funcione da mesma maneira que a função default.
+
+Vantagens da Implementação de Default
+Implementar ou derivar o trait Default traz a vantagem de tornar o tipo compatível com várias funções da biblioteca padrão de Rust que exigem uma implementação Default. Isso inclui, por exemplo, as funções *or_default, que permitem criar valores padrão de forma conveniente e segura.
 
 ## Paradigmas da linguagem
 Rust é uma linguagem de programação que combina paradigmas de programação imperativa, funcional e orientada a objetos, foi projetado para superar algumas das limitações e problemas comumente encontrados em C, especialmente no que diz respeito à segurança da memória e ao gerenciamento de recursos.
