@@ -66,6 +66,39 @@ int main() {
     free(x);
 }
 ```
+- Rust facilita a escrita de código concorrente seguro, pois garante que múltiplos threads não possam modificar dados ao mesmo tempo, a menos que explicitamente permitido.
+-  A concorrência em C é gerida manualmente, geralmente usando bibliotecas como pthreads. Isso exige um cuidado extra para evitar condições de corrida e outros problemas de concorrência.
+(colocar algum exemplo de codigo)
+- Rust fornece abstrações de alto nível, como pattern matching, traits, e enums.
+- C oferece um conjunto de abstrações mais básico e menos expressivo. Estruturas e funções são os principais meios de abstração em C.
+```Rust
+enum VoteOption {
+    Option1,
+    Option2,
+}
+
+fn process_vote(option: VoteOption) {
+    match option {
+        VoteOption::Option1 => println!("Vote for Option 1"),
+        VoteOption::Option2 => println!("Vote for Option 2"),
+    }
+}
+```
+
+```C
+enum VoteOption { Option1, Option2 };
+
+void process_vote(enum VoteOption option) {
+    switch (option) {
+        case Option1:
+            printf("Vote for Option 1\n");
+            break;
+        case Option2:
+            printf("Vote for Option 2\n");
+            break;
+    }
+}
+```
 
 ## Avaliação da linguagem
 ### Vantagens do Rust
