@@ -176,7 +176,7 @@ Os projetos desenvolvidos com Rust e tecnologias de blockchain podem incorrer em
 
 1. Custos de Desenvolvimento:
 
-Treinamento e Curva de Aprendizado: Embora Rust seja altamente eficiente e seguro, a curva de aprendizado pode ser íngreme para desenvolvedores acostumados com outras linguagens. Isso pode resultar em custos adicionais para treinamento e tempo de adaptação.
+- Treinamento e Curva de Aprendizado: Embora Rust seja altamente eficiente e seguro, a curva de aprendizado pode ser íngreme para desenvolvedores acostumados com outras linguagens. Isso pode resultar em custos adicionais para treinamento e tempo de adaptação.
 Tempo de Desenvolvimento: Rust oferece segurança e desempenho elevados, mas isso pode vir com o custo de tempos de desenvolvimento mais longos, especialmente durante a fase inicial de adaptação à linguagem.
 2. Custos de Infraestrutura:
 
