@@ -34,7 +34,7 @@ Rust é uma linguagem de programação multiparadigma compilada desenvolvida pel
 - Rust 1.56 (Outubro de 2021): A Rust 2021 Edition contém várias mudanças que trazem novos recursos e mais consistência à linguagem. Adições ao prelude (TryInto, TryFrom e FromIterator), array.into_iter() muda o significado de ser a chamada para IntoIterator::into_iter, entre outros aprimoramentos no compilador e na linguagem, e novos recursos para facilitar a manutenção de código de grandes projetos.
 - Rust 1.82 (programada para ser lançada em outubro de 2024): Adições ao prelude (future, IntoFuture). O static_mut_refslint será um erro grave que não poderá ser desabilitado, isto impedirá que uma referência compartilhada ou mutável seja tomada para um static mut, entre outras mudanças que ainda estão em processo de desenvolvimento. 
 ## Projeto
-O **System Votation** é um sistema de votação segura desenvolvido em Rust e utilizando tecnologia de blockchain. O objetivo deste projeto é garantir que cada voto seja único, seguro e registrado de forma imutável, permitindo um processo seguro de votação.
+O **System Votation** é um sistema de votação segura desenvolvido em Rust e utilizando tecnologia de blockchain. O objetivo deste projeto é garantir que cada voto seja único, seguro e registrado de forma imutável, permitindo um processo seguro de votação. O sistema é executado em um ambiente Docker, o que facilita a configuração, a implantação e a escalabilidade.
 ### Premissas
 - Desenvolvimento de um sistema de votação baseado em blockchain usando Rust.
 - Garantia de que cada eleitor possa votar apenas uma vez.
