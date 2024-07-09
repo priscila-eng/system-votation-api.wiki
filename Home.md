@@ -60,7 +60,12 @@ fn main() {
     let x = vec![1, 2, 3];
 }
 ```
-
+```C
+int main() {
+    int *x = malloc(3 * sizeof(int));
+    free(x);
+}
+```
 
 ## Avaliação da linguagem
 ### Vantagens do Rust
