@@ -171,7 +171,7 @@ Em Rust, o sistema de tipos e o borrow checker ajudam a garantir que cada eleito
 - O desempenho eficiente de Rust é um benefício, permitindo processar rapidamente dados de eleições e votos.
 - A curva de aprendizado e os tempos de compilação mais longos foram os principais desafios encontrados.
 
-## Custo e outros
+## Custo
 Custos de Projetos com Rust e Blockchain
 Os projetos desenvolvidos com Rust e tecnologias de blockchain podem incorrer em diversos tipos de custos, que podem variar dependendo da complexidade e dos requisitos específicos do projeto.
 1. Custo de Aprendizado: Alto
