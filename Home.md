@@ -2,11 +2,11 @@ Welcome to the system-votation-api wiki!
 
 ## Desenvolvedores do projeto
 
-- Alan Henrique Rangel Ferreira 
-- Alexandre Freitas Souza 
-- Bianca Neves da Silva 
-- Guilherme Ribeiro de Macedo
-- Priscila Angel Rodrigues Silva 
+- Alan Henrique Rangel Ferreira    - 190101270
+- Alexandre Freitas Souza          - 212008375
+- Bianca Neves da Silva            - 231013583
+- Guilherme Ribeiro de Macedo      - 170162354
+- Priscila Angel Rodrigues Silva   - 190094699
 
 ## Slides
 
