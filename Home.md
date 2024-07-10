@@ -8,6 +8,9 @@ Welcome to the LadeiraVote wiki!
 - Guilherme Ribeiro de Macedo      - 170162354
 - Priscila Angel Rodrigues Silva   - 190094699
 
+## Tarefas Realizadas Pelo Grupo
+[Divisão das tarefas realizadas pelo grupo](https://docs.google.com/document/d/1P6isLxYLdOS10XbM5EdW45LyMYztqCcFKEa5t8C88gY/edit?usp=drivesdk)
+
 ## Slides
 [Slide do projeto](https://www.canva.com/design/DAGKZ7XB6kM/_RB3bEVST3jmy_XJ32gHbw/edit?utm_content=DAGKZ7XB6kM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
