@@ -1,4 +1,4 @@
-Welcome to the LadeiraVote wiki!
+Welcome to the LadeiraSecurityVote wiki!
 
 ## Desenvolvedores do projeto
 
