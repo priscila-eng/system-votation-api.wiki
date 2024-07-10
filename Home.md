@@ -9,6 +9,7 @@ Welcome to the LadeiraVote wiki!
 - Priscila Angel Rodrigues Silva   - 190094699
 
 ## Slides
+[Slide do projeto](https://www.canva.com/design/DAGKZ7XB6kM/_RB3bEVST3jmy_XJ32gHbw/edit?utm_content=DAGKZ7XB6kM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ## Histórico e Versões da linguagem
 Rust é uma linguagem de programação multiparadigma compilada desenvolvida pela Mozilla. A linguagem surgiu como um projeto pessoal de Graydon Hoare, que conseguiu apoio da organização em 2009 e o anunciou em 2010. Ela foi projetada para ser “segura, concorrente e prática”, mas, ao contrário de outras linguagens seguras, Rust não utiliza um coletor de lixo. Além disso, Rust possui suporte nativo ao WebAssembly, o que a torna uma escolha popular para o desenvolvimento de aplicações web de alto desempenho.
